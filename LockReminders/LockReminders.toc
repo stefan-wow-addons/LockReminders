@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: LockReminders
+## Version: 1.0.0
+## Notes: Warlock icons: under 2 Soul Shards, no Healthstone, your Soulstone not on anyone, Soul Link not active, no Demonic Sacrifice buff with Demonic Pact.
+## SavedVariables: LockRemindersDB
+
+LockReminders.lua
